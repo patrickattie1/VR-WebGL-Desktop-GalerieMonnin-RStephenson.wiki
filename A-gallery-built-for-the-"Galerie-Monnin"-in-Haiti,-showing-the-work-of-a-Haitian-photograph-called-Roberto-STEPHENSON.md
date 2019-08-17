@@ -9,6 +9,6 @@ This gallery was built for the following platforms:
 Desktop (Windows 10)
 WebGL
 Samsung Gear VR (Android device) using a Samsung Galaxy 6 smartphone and a Gear VR controller's trigger and touchpad.
-The WebGL version is visible at the following URL: https://patrickattie.itch.io/galerievirtuelle (password = Galerie)
+The WebGL version is visible at the following URL: https://patrickattie.itch.io/galerievirtuelle (password = galvir)
 
 For more information, email to patrick.attie@esih.edu
