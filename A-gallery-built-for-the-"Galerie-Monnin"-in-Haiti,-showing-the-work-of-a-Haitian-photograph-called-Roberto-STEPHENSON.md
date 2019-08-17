@@ -1,8 +1,8 @@
 This application was developed for the "Galerie Monnin" to introduce the use of Virtual Reality (VR) to present the portfolio of a recognized Haitian photographer named Roberto Stephenson under the form of a virtual gallery.
 
-Avatars and teleports are used in this application.
-
 ![Photo de Roberto Stephenson](https://github.com/patrickattie1/VR-WebGL-Desktop-GalerieMonnin-RStephenson/blob/master/Assets/Content/Photos/PhotoArtiste/roberto.jpg)
+
+Avatars and teleports are used in this application.
 
 Those are the photos of objects commonly used in the streets.
 
