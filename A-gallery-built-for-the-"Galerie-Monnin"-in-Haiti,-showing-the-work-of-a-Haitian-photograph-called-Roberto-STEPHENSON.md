@@ -2,7 +2,7 @@ This application was developed for the "Galerie Monnin" to introduce the use of 
 
 ![Photo de Roberto Stephenson](https://github.com/patrickattie1/VR-WebGL-Desktop-GalerieMonnin-RStephenson/blob/master/Assets/Content/Photos/PhotoArtiste/roberto.jpg)
 
-Avatars and teleports are used in this application.
+Avatars and teleports are used in the VR version of this application.
 
 Those are the photos of objects commonly used in the streets.
 
